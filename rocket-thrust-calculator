@@ -1,0 +1,9 @@
+# Simple rocket thrust calculator
+mass_flow = 10.0 # kg/s
+exhaust_velocity = 2800.0 # m/s
+gravity = 9.81 # m/s^2
+
+thrust = mass_flow * exhaust_velocity * gravity
+
+print(f"Thrust: {thrust} N")
+print(f"Thrust: {thrust / 1000: .1f} kN")
